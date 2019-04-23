@@ -2,7 +2,7 @@
 * DescriptionForLogicFunction
   * [Function.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Function.java)
   * [Karnaugh.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Karnaugh.java)
-  * [OperationSymbol.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Karnaugh.java)
+  * [OperationSymbol.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/OperationSymbol.java)
       * 初级逻辑门 
       * 初级组合逻辑门
       * 中级输入增强逻辑门
