@@ -7,3 +7,6 @@
   * Karnaugh.java
   * OperationSymbol.java
   * TrueList.java
+* LogicCircuitModule
+  * Module74HC138.java
+  * Module74HC148.java
