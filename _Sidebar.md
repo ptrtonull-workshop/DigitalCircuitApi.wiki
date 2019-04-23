@@ -1,6 +1,6 @@
-欢迎访问数字电路API的wiki！
+欢迎访问本仓库的wiki！
 * DescriptionForLogicFunction
-  * [Function.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/blob/master/src/DescriptionForLogicFunction/OperationSymbol.java)
+  * [Function.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Function.java)
       * 初级逻辑门 
       * 初级组合逻辑门
       * 中级输入增强逻辑门
