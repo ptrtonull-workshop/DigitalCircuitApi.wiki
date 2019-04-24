@@ -1,8 +1,6 @@
 目录
-* DescriptionForLogicFunction
-
+### DescriptionForLogicFunction
 ***
-
   * [Function.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Function.java)
   * [Karnaugh.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Karnaugh.java)
   * [OperationSymbol.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/OperationSymbol.java)
@@ -13,10 +11,8 @@
   * [TrueList.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/TrueList.java)
       * 真值表的初始化
       * 真值表的转化
-* LogicCircuitModule
-
+### LogicCircuitModule
 ***
-
   * [Module74HC138.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Module74HC138.java)
       * 控制输出端类
       * 编码输出端类
