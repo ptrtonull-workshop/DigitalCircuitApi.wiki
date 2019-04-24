@@ -12,4 +12,9 @@ A.这个项目由Github用户[wangtingzheng](https://github.com/WangTingZheng)�
 A.这个项目是数字电子技术的数字化，能让你在软件上运行逻辑电路，类似于[Nand2Tetris](https://github.com/havivha/Nand2Tetris)
 ### Q4.将来有什么打算？  
 A.如果该项目成形了，我打算把它用在我的世界mod制作上，具体看[这里](https://github.com/ptrtonull-workshop/MinecraftMod/projects/1)
-
+## 如何使用？
+在你的工作区文件下
+``` git
+git clone https://github.com/ptrtonull-workshop/DigitalCircuitApi
+```
+打开Eclipse，在Eclipse的工作区中进行开发
