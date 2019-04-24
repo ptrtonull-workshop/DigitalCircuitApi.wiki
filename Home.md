@@ -7,7 +7,7 @@
 ### Q1.这个项目是用什么写的？
 A.这个项目使用Eclipse for java开发，为了更好地承接该项目，建议使用Esplicse进行开发  
 ### Q2.这个项目现在由谁开发？
-A.这个项目由Github用户[wangtingzheng](https://github.com/WangTingZheng)主力开发，你也可以去[HarryGuo](https://github.com/HarryGuo)查看fork版本，会有不一样的功能
+A.这个项目由Github用户[wangtingzheng](https://github.com/WangTingZheng)主力开发，你也可以去[HarryGuo](https://github.com/HarryG55)查看fork版本，会有不一样的功能
 ### Q3.这个项目用来干嘛的？  
 A.这个项目是数字电子技术的数字化，能让你在软件上运行逻辑电路，类似于[Nand2Tetris](https://github.com/havivha/Nand2Tetris)
 ### Q4.将来有什么打算？  
