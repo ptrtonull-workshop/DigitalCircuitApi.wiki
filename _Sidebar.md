@@ -6,6 +6,7 @@
       * 初级逻辑门 
       * 初级组合逻辑门
       * 中级输入增强逻辑门
+      * 扩展逻辑门
   * [TrueList.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/TrueList.java)
       * 真值表的初始化
       * 真值表的转化
