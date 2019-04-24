@@ -7,6 +7,8 @@
       * 初级组合逻辑门
       * 中级输入增强逻辑门
   * [TrueList.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/TrueList.java)
+      * 真值表的初始化
+      * 真值表的转化
 * LogicCircuitModule
   * [Module74HC138.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Module74HC138.java)
   * [Module74HC148.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Module74HC148.java)
