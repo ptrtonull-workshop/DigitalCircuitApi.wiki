@@ -14,3 +14,5 @@
       * 控制输出端接口instructions类
       * 编码输出端接口outPut类
   * [Module74HC148.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Module74HC148.java)
+  * [Module74HC153.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/Module74HC153.java)
+  * [BS201A.java](https://github.com/ptrtonull-workshop/DigitalCircuitApi/wiki/BS201A.java)
