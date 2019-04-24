@@ -1,3 +1,13 @@
+## 芯片资料
+
+### 逻辑图
+![logic](https://i.loli.net/2019/04/24/5cc075966caa9.png)
+### 函数式
+![function](https://i.loli.net/2019/04/24/5cc07596941b3.png)
+### 真值表
+![truelist](https://i.loli.net/2019/04/24/5cc07596bfdc0.png)
+
+
 ### 芯片初始化
 |数据结构|定义|备注|
 |-------|-----|----|
@@ -14,3 +24,4 @@
 | int Y0Nor(int inputtemp[])     | [整型数组二维]inputtemp[芯片输入数组]| 整型[输出结果] | 得到在目前输入情况下得到的Y0端结果|
 | int Y1Nor(int inputtemp[])     | [整型数组二维]inputtemp[芯片输入数组]| 整型[输出结果] | 得到在目前输入情况下得到的Y1端结果|
 |int Y2Nor(int inputtemp[])      | [整型数组二维]inputtemp[芯片输入数组]| 整型[输出结果] | 得到在目前输入情况下得到的Y1端结果|
+
